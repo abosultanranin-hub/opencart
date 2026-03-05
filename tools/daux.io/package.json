@@ -19,7 +19,7 @@
     "webpack-cli": "^5.1.1"
   },
   "scripts": {
-    "build": "./build.sh",
+    "build": "node init && ./build.sh",
     "watch": "crafty watch",
     "test": "./test.sh",
     "lint:js:format": "biome format src *.js",

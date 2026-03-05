@@ -57,5 +57,6 @@
 /.php-cs-fixer.cache
 
 # ENV
-.env
 .env.docker
+config.bat
+node_modules
